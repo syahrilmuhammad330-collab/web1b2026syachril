@@ -320,8 +320,9 @@ footer {
 
 /* 2. Kolom Kiri: Kartu Formulir Pemesanan */
 .contact-form-card {
-    flex: 2 1 500px;
+    flex: 2 1 100px;
     background-color: var(--white);
+    min-width: 0;
     padding: 30px;
     border-radius: 10px;
     box-shadow: var(--shadow-soft);
@@ -442,8 +443,9 @@ footer {
 
 /* 3.Kolom Kanan: Kartu Informasi Studio & Peta */
 .contact-info-card {
-    flex: 1 1 320px;
+    flex: 1 1 250px;
     background-color: var(--primary-color);
+    min-width: 0;
     color: var(--white);
     padding: 30px;
     border-radius: 10px;

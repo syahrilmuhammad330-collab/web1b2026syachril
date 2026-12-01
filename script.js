@@ -59,7 +59,7 @@ function tambahInputLink() {
     // 3. Masukkan template HTML untuk inputan baru beserta tombol hapus
     divBaru.innerHTML = `
     <input type="url" name="referensi_link"[]" placeholder="https://contoh-website-acuan-${jumlahLink}.com" class="input-dynamic">
-    <button type="button" class="btn-hapus" onlick="hapusInputLink('${divBaru.id}')">Hapus</button>
+    <button type="button" class="btn-hapus" onclick="hapusInputLink('${divBaru.id}')">Hapus</button>
     `;
 
     // 4. Sisipkan elemen baru ke dalam container DOM
